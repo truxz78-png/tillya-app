@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://truxz78-png.github.io/tillya-app/sitemap.xml
